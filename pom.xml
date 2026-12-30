@@ -19,7 +19,7 @@
         <xstream.version>1.4.17</xstream.version>
         <h2.version>1.4.200</h2.version>
         <dom4j.version>1.6.1</dom4j.version>
-        <collections.version>3.2.1</collections.version>
+        <collections.version>3.2.2</collections.version>
         <nimbus.version>9.31</nimbus.version>
     </properties>
 
