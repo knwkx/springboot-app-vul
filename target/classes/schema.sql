@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS shipment (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    destination VARCHAR(100) NOT NULL,
+    weight_kg INT NOT NULL
+);

@@ -1,0 +1,8 @@
+com/acme/shipment/ShipmentApplication.class
+com/acme/shipment/ShipmentController.class
+com/acme/shipment/ShipmentRepository.class
+com/acme/shipment/CarrierDirectory.class
+com/acme/shipment/ShipmentXmlService.class
+com/acme/shipment/ManifestParser.class
+com/acme/shipment/Shipment.class
+com/acme/shipment/TrackingTokenService.class
